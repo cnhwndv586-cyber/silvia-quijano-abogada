@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silvia Raquel Quijano Velasco | Abogada</title>
+  <meta name="description" content="Silvia Raquel Quijano Velasco, abogada con más de 25 años de experiencia. Derecho administrativo, constitucional, laboral y disciplinario. Atención en Popayán y a nivel nacional.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#102a43">
+  <meta property="og:title" content="Silvia Raquel Quijano Velasco | Abogada">
+  <meta property="og:description" content="Más de 25 años de experiencia en derecho administrativo, constitucional, laboral y disciplinario. Atención en Popayán y a nivel nacional.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root{
+      --navy:#102a43;
+      --navy-2:#173f5f;
+      --gold:#b68a45;
+      --cream:#f7f4ee;
+      --ink:#1f2933;
+      --muted:#66788a;
+      --white:#fff;
+      --line:#e6e0d6;
+      --shadow:0 18px 45px rgba(16,42,67,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      color:var(--ink);
+      background:#fff;
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,calc(100% - 38px));margin:auto}
+    .nav{
+      position:sticky;top:0;z-index:20;
+      background:rgba(255,255,255,.95);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid rgba(16,42,67,.08)
+    }
+    .nav-inner{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy)}
+    .brand-mark{
+      width:42px;height:42px;border-radius:50%;
+      display:grid;place-items:center;
+      background:var(--navy);color:#fff;
+      font-family:Georgia,serif;font-size:19px
+    }
+    .brand small{display:block;color:var(--gold);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:10px}
+    .nav-links{display:flex;gap:24px;font-size:14px;font-weight:650;color:#435466}
+    .nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:11px 16px;border-radius:999px;background:var(--navy);color:#fff;font-weight:750;font-size:14px}
+    .hero{
+      background:
+        radial-gradient(circle at 85% 20%, rgba(182,138,69,.13), transparent 28%),
+        linear-gradient(135deg,#f9f7f2 0%,#fff 58%);
+      padding:78px 0 70px;
+      overflow:hidden
+    }
+    .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:58px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    h1{
+      margin:13px 0 18px;
+      color:var(--navy);
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:clamp(42px,6vw,72px);
+      line-height:1.03;
+      letter-spacing:-.025em
+    }
+    .hero p{font-size:19px;color:#526577;max-width:670px;margin:0 0 28px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      min-height:50px;padding:0 20px;border-radius:10px;
+      font-weight:800;transition:.2s transform,.2s box-shadow
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{background:var(--navy);color:#fff;box-shadow:0 10px 24px rgba(16,42,67,.18)}
+    .btn-secondary{border:1px solid #c8b28e;color:var(--navy);background:#fff}
+    .portrait-wrap{position:relative;display:grid;place-items:center}
+    .portrait{
+      width:min(390px,90vw);aspect-ratio:4/5;border-radius:30px;
+      background:linear-gradient(145deg,var(--navy),#254f70);
+      box-shadow:var(--shadow);
+      display:grid;place-items:center;position:relative;overflow:hidden
+    }
+    .portrait:before{
+      content:"";position:absolute;width:250px;height:250px;border-radius:50%;
+      border:1px solid rgba(255,255,255,.14);top:35px;right:-70px
+    }
+    .portrait-initials{
+      font-family:Georgia,serif;font-size:106px;color:#fff;letter-spacing:-.08em;
+      transform:translateX(-5px)
+    }
+    .portrait-note{
+      position:absolute;bottom:26px;left:26px;right:26px;
+      color:rgba(255,255,255,.8);font-size:13px;text-align:center
+    }
+    .experience-badge{
+      position:absolute;left:-15px;bottom:58px;background:#fff;
+      border:1px solid #eee3d4;border-radius:16px;padding:15px 18px;
+      box-shadow:0 12px 30px rgba(16,42,67,.14)
+    }
+    .experience-badge strong{display:block;color:var(--gold);font-size:24px;line-height:1}
+    .experience-badge span{font-size:12px;color:#5d6d7d;font-weight:700}
+    section{padding:78px 0}
+    .section-kicker{color:var(--gold);font-size:12px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+    h2{
+      margin:8px 0 16px;color:var(--navy);
+      font-family:Georgia,serif;font-size:clamp(30px,4vw,44px);line-height:1.15
+    }
+    .lead{font-size:18px;color:#617386;max-width:760px}
+    .practice{background:var(--cream)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .card{
+      background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;
+      box-shadow:0 8px 24px rgba(16,42,67,.05)
+    }
+    .card .icon{
+      width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+      background:#f3eadc;color:var(--gold);font-size:21px;margin-bottom:16px
+    }
+    .card h3{margin:0 0 8px;color:var(--navy);font-size:19px}
+    .card p{margin:0;color:#68798a;font-size:15px}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:start}
+    .factbox{
+      background:var(--navy);color:#fff;border-radius:24px;padding:34px;
+      box-shadow:var(--shadow)
+    }
+    .fact{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+    .fact:last-child{border-bottom:0}
+    .fact strong{display:block;font-size:22px;color:#fff}
+    .fact span{font-size:13px;color:#c8d6e2}
+    .coverage{
+      background:linear-gradient(135deg,var(--navy),#1d4c70);color:#fff
+    }
+    .coverage h2,.coverage .section-kicker{color:#fff}
+    .coverage p{color:#d5e1ea;max-width:750px}
+    .cities{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .city{border:1px solid rgba(255,255,255,.22);padding:9px 14px;border-radius:999px;font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:34px;align-items:stretch}
+    .contact-card{
+      border:1px solid var(--line);border-radius:22px;padding:30px;background:#fff
+    }
+    .contact-card h3{color:var(--navy);margin-top:0}
+    .contact-row{padding:13px 0;border-bottom:1px solid #eee}
+    .contact-row:last-child{border:0}
+    .contact-row small{display:block;color:#7a8794}
+    .contact-row strong{color:var(--navy)}
+    .note{font-size:12px;color:#7b8895;margin-top:20px}
+    footer{background:#0b2235;color:#c5d1da;padding:32px 0;font-size:13px}
+    footer .container{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    .wa-float{
+      position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;
+      border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;
+      font-size:27px;box-shadow:0 12px 28px rgba(0,0,0,.22)
+    }
+    @media(max-width:850px){
+      .nav-links{display:none}
+      .hero{padding-top:48px}
+      .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-grid{gap:38px}
+      .portrait{width:min(340px,90vw)}
+      .cards{grid-template-columns:1fr 1fr}
+      .portrait-wrap{margin-top:6px}
+    }
+    @media(max-width:580px){
+      .container{width:min(100% - 28px,1120px)}
+      .brand span.name{font-size:13px}
+      .nav-cta{padding:10px 13px;font-size:12px}
+      .cards{grid-template-columns:1fr}
+      section{padding:60px 0}
+      .hero p{font-size:17px}
+      .experience-badge{left:4px;bottom:42px}
+      footer .container{display:block}
+      footer .container div+div{margin-top:8px}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Attorney",
+    "name":"Silvia Raquel Quijano Velasco",
+    "telephone":"+57 300 798 5689",
+    "areaServed":"Colombia",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Popayán",
+      "addressCountry":"CO"
+    },
+    "knowsAbout":[
+      "Derecho administrativo",
+      "Derecho constitucional",
+      "Derecho laboral",
+      "Derecho disciplinario",
+      "Derecho civil",
+      "Derecho penal"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <div class="brand-mark">SQ</div>
+        <div>
+          <span class="name">Silvia Quijano Velasco</span>
+          <small>Abogada</small>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#perfil">Perfil</a>
+        <a href="#areas">Áreas de práctica</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <a class="nav-cta" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Experiencia · Rigor · Acompañamiento</div>
+          <h1>Silvia Raquel<br>Quijano Velasco</h1>
+          <p>Abogada con más de 25 años de experiencia profesional, con especial trayectoria en derecho administrativo, constitucional, laboral y disciplinario.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            <a class="btn btn-secondary" href="#areas">Ver áreas de práctica</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait">
+            <div class="portrait-initials">SQ</div>
+            <div class="portrait-note">Aquí incorporaremos posteriormente la fotografía profesional.</div>
+          </div>
+          <div class="experience-badge">
+            <strong>25+</strong>
+            <span>años de experiencia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="perfil">
+      <div class="container about-grid">
+        <div class="factbox">
+          <div class="fact"><strong>25+ años</strong><span>de ejercicio profesional</span></div>
+          <div class="fact"><strong>Popayán</strong><span>ciudad de residencia y atención</span></div>
+          <div class="fact"><strong>Cobertura nacional</strong><span>con experiencia de trabajo en distintas ciudades del país</span></div>
+        </div>
+        <div>
+          <div class="section-kicker">Perfil profesional</div>
+          <h2>Defensa jurídica con experiencia y criterio</h2>
+          <p class="lead">La práctica profesional de Silvia Raquel Quijano Velasco se concentra especialmente en asuntos de derecho administrativo, constitucional, laboral y disciplinario. También atiende procesos y controversias en materia civil y, de manera ocasional, asuntos penales.</p>
+          <p>Su ejercicio profesional combina asesoría, representación y litigio, con atención directa a cada caso y análisis de las particularidades jurídicas de cada cliente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice" id="areas">
+      <div class="container">
+        <div class="section-kicker">Áreas de práctica</div>
+        <h2>Asesoría y representación jurídica</h2>
+        <p class="lead">Atención a personas y organizaciones en diferentes áreas del derecho, con especial énfasis en las siguientes materias.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">§</div>
+            <h3>Derecho administrativo</h3>
+            <p>Asesoría y representación en asuntos relacionados con actuaciones administrativas y controversias frente a entidades públicas.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚖</div>
+            <h3>Derecho constitucional</h3>
+            <p>Análisis y defensa de derechos constitucionales mediante los mecanismos jurídicos aplicables a cada situación.</p>
+          </article>
+          <article class="card">
+            <div class="icon">▣</div>
+            <h3>Derecho laboral</h3>
+            <p>Acompañamiento en conflictos y consultas derivados de relaciones laborales y sus consecuencias jurídicas.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◎</div>
+            <h3>Derecho disciplinario</h3>
+            <p>Asesoría y representación en actuaciones y procesos de naturaleza disciplinaria.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⌂</div>
+            <h3>Derecho civil</h3>
+            <p>Representación y asesoría en controversias civiles de acuerdo con las necesidades específicas del caso.</p>
+          </article>
+          <article class="card">
+            <div class="icon">◇</div>
+            <h3>Asuntos penales</h3>
+            <p>Atención ocasional de asuntos de naturaleza penal, previa revisión de las circunstancias particulares del caso.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="coverage" id="cobertura">
+      <div class="container">
+        <div class="section-kicker">Cobertura</div>
+        <h2>Atención desde Popayán y a nivel nacional</h2>
+        <p>Con sede de atención en Popayán y posibilidad de acompañamiento jurídico en otras ciudades, incluyendo Cali, Medellín y Bogotá, según la naturaleza y necesidades del asunto.</p>
+        <div class="cities">
+          <span class="city">Popayán</span>
+          <span class="city">Cali</span>
+          <span class="city">Medellín</span>
+          <span class="city">Bogotá</span>
+          <span class="city">Colombia</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">Contacto</div>
+          <h2>Cuéntenos brevemente su caso</h2>
+          <p class="lead">Puede comunicarse directamente por WhatsApp para solicitar información sobre una consulta o acompañamiento jurídico.</p>
+          <a class="btn btn-primary" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Contactar por WhatsApp</a>
+          <p class="note">El envío de un mensaje no constituye por sí solo una relación profesional ni implica aceptación del caso.</p>
+        </div>
+        <div class="contact-card">
+          <h3>Información de contacto</h3>
+          <div class="contact-row">
+            <small>Profesional</small>
+            <strong>Silvia Raquel Quijano Velasco</strong>
+          </div>
+          <div class="contact-row">
+            <small>WhatsApp</small>
+            <strong>+57 300 798 5689</strong>
+          </div>
+          <div class="contact-row">
+            <small>Ubicación principal</small>
+            <strong>Popayán, Cauca</strong>
+          </div>
+          <div class="contact-row">
+            <small>Cobertura</small>
+            <strong>Atención nacional según el caso</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> Silvia Raquel Quijano Velasco.</div>
+      <div>Servicios jurídicos · Colombia</div>
+    </div>
+  </footer>
+
+  <a class="wa-float" aria-label="WhatsApp" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">◉</a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
