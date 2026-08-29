@@ -138,6 +138,23 @@
     .coverage p{color:#d5e1ea;max-width:750px}
     .cities{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
     .city{border:1px solid rgba(255,255,255,.22);padding:9px 14px;border-radius:999px;font-size:14px}
+    .form-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .forms-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+    .form-card{
+      border:1px solid var(--line);border-radius:22px;padding:28px;background:#fff;
+      box-shadow:0 8px 24px rgba(16,42,67,.05)
+    }
+    .form-card h3{margin:0 0 8px;color:var(--navy);font-size:22px}
+    .form-card .form-intro{margin:0 0 20px;color:#68798a;font-size:14px}
+    .field{margin-bottom:14px}
+    .field label{display:block;margin-bottom:6px;color:var(--navy);font-size:13px;font-weight:750}
+    .field input,.field select,.field textarea{
+      width:100%;border:1px solid #d9d4cb;border-radius:10px;padding:12px 13px;
+      font:inherit;color:var(--ink);background:#fff
+    }
+    .field textarea{min-height:110px;resize:vertical}
+    .form-submit{border:0;cursor:pointer;width:100%}
+    .form-status{display:none;margin-top:12px;padding:10px 12px;border-radius:10px;background:#f7f4ee;color:#5d6d7d;font-size:13px}
     .contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:34px;align-items:stretch}
     .contact-card{
       border:1px solid var(--line);border-radius:22px;padding:30px;background:#fff
@@ -158,7 +175,7 @@
     @media(max-width:850px){
       .nav-links{display:none}
       .hero{padding-top:48px}
-      .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-grid,.about-grid,.contact-grid,.forms-wrap{grid-template-columns:1fr}
       .hero-grid{gap:38px}
       .portrait{width:min(340px,90vw)}
       .cards{grid-template-columns:1fr 1fr}
@@ -207,6 +224,7 @@
         <a href="#areas">Áreas de práctica</a>
         <a href="#cobertura">Cobertura</a>
         <a href="#contacto">Contacto</a>
+        <a href="#agendar">Agendar consulta</a>
       </div>
       <a class="nav-cta" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Consultar por WhatsApp</a>
     </div>
@@ -222,12 +240,12 @@
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Escribir por WhatsApp</a>
             <a class="btn btn-secondary" href="#areas">Ver áreas de práctica</a>
+            <a class="btn btn-secondary" href="#agendar">Agendar consulta</a>
           </div>
         </div>
         <div class="portrait-wrap">
           <div class="portrait">
             <div class="portrait-initials">SQ</div>
-            <div class="portrait-note">Aquí incorporaremos posteriormente la fotografía profesional.</div>
           </div>
           <div class="experience-badge">
             <strong>25+</strong>
@@ -248,7 +266,7 @@
           <div class="section-kicker">Perfil profesional</div>
           <h2>Defensa jurídica con experiencia y criterio</h2>
           <p class="lead">La práctica profesional de Silvia Raquel Quijano Velasco se concentra especialmente en asuntos de Derecho Administrativo, Constitucional, Laboral, Civil y Disciplinario.</p>
-          <p>Su ejercicio profesional combina asesoría, representación y litigio, con atención directa a cada caso y análisis de las particularidades jurídicas de cada cliente.</p>
+          <p class="lead">Su ejercicio profesional combina asesoría, representación y litigio, con atención directa a cada caso y análisis de las particularidades jurídicas de cada cliente.</p>
         </div>
       </div>
     </section>
@@ -304,33 +322,90 @@
     </section>
 
     <section id="contacto">
-      <div class="container contact-grid">
-        <div>
-          <div class="section-kicker">Contacto</div>
-          <h2>Cuéntenos brevemente su caso</h2>
-          <p class="lead">Puede comunicarse directamente por WhatsApp para solicitar información sobre una consulta o acompañamiento jurídico.</p>
-          <a class="btn btn-primary" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Contactar por WhatsApp</a>
-          <p class="note">El envío de un mensaje no constituye por sí solo una relación profesional ni implica aceptación del caso.</p>
+      <div class="container">
+        <div class="section-kicker">Contacto</div>
+        <h2>Contáctenos o solicite una consulta</h2>
+        <p class="lead">Puede escribir por WhatsApp o dejar sus datos en uno de los formularios. La activación del envío automático por correo se realizará en el siguiente paso.</p>
+
+        <div class="form-links">
+          <a class="btn btn-primary" href="https://wa.me/573007985689?text=Hola%20Dra.%20Silvia%20Quijano%2C%20quisiera%20consultar%20sobre%20un%20asunto%20jur%C3%ADdico." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-secondary" href="#form-contacto">Enviar un mensaje</a>
+          <a class="btn btn-secondary" href="#agendar">Agendar consulta</a>
         </div>
-        <div class="contact-card">
-          <h3>Información de contacto</h3>
-          <div class="contact-row">
-            <small>Profesional</small>
-            <strong>Silvia Raquel Quijano Velasco</strong>
-          </div>
-          <div class="contact-row">
-            <small>WhatsApp</small>
-            <strong>+57 300 798 5689</strong>
-          </div>
-          <div class="contact-row">
-            <small>Ciudades de atención</small>
-            <strong>Nivel nacional</strong>
-          </div>
-          <div class="contact-row">
-            <small>Cobertura</small>
-            <strong>Atención nacional según el caso</strong>
-          </div>
+
+        <div class="forms-wrap">
+          <form class="form-card" id="form-contacto" data-demo-form>
+            <h3>Contáctenos</h3>
+            <p class="form-intro">Déjenos un mensaje corto y sus datos de contacto.</p>
+            <div class="field">
+              <label for="contact-name">Nombre</label>
+              <input id="contact-name" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="contact-email">Correo electrónico</label>
+              <input id="contact-email" name="correo" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="contact-phone">Teléfono</label>
+              <input id="contact-phone" name="telefono" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="contact-message">Mensaje</label>
+              <textarea id="contact-message" name="mensaje" maxlength="800" required></textarea>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">Enviar mensaje</button>
+            <div class="form-status" role="status"></div>
+          </form>
+
+          <form class="form-card" id="agendar" data-demo-form>
+            <h3>Agendar consulta</h3>
+            <p class="form-intro">Envíe la solicitud. Después podrá recibir el valor de la consulta para confirmarla o cancelarla.</p>
+            <div class="field">
+              <label for="booking-name">Nombre</label>
+              <input id="booking-name" name="nombre" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="booking-email">Correo electrónico</label>
+              <input id="booking-email" name="correo" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="booking-phone">Teléfono</label>
+              <input id="booking-phone" name="telefono" type="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="booking-city">Ciudad</label>
+              <input id="booking-city" name="ciudad" type="text" autocomplete="address-level2" required>
+            </div>
+            <div class="field">
+              <label for="booking-area">Área jurídica</label>
+              <select id="booking-area" name="area" required>
+                <option value="">Seleccione una opción</option>
+                <option>Derecho Administrativo</option>
+                <option>Derecho Constitucional</option>
+                <option>Derecho Laboral</option>
+                <option>Derecho Disciplinario</option>
+                <option>Derecho Civil</option>
+                <option>Otra / No estoy seguro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="booking-message">Breve descripción del asunto</label>
+              <textarea id="booking-message" name="asunto" maxlength="1200" required></textarea>
+            </div>
+            <div class="field">
+              <label for="booking-date">Fecha preferida</label>
+              <input id="booking-date" name="fecha" type="date">
+            </div>
+            <div class="field">
+              <label for="booking-time">Horario preferido</label>
+              <input id="booking-time" name="hora" type="time">
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">Solicitar consulta</button>
+            <div class="form-status" role="status"></div>
+          </form>
         </div>
+
+        <p class="note">El envío de un mensaje o de una solicitud de consulta no constituye por sí solo una relación profesional ni implica aceptación del caso.</p>
       </div>
     </section>
   </main>
@@ -346,6 +421,15 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('[data-demo-form]').forEach(function(form){
+      form.addEventListener('submit', function(event){
+        event.preventDefault();
+        const status = form.querySelector('.form-status');
+        status.style.display = 'block';
+        status.textContent = 'Formulario listo. Falta activar el servicio de envío por correo para que esta información llegue automáticamente.';
+      });
+    });
   </script>
 </body>
 </html>
